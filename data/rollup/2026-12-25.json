@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25 14:30:23",
+  "alerts24h": {
+    "total": 134113,
+    "cr": 1276,
+    "hi": 34936,
+    "me": 1863,
+    "lo": 96038,
+    "available": true
+  },
+  "guard": {
+    "blocked": 98,
+    "blockTotal": 11002,
+    "blockActive": 6
+  },
+  "honeypot": {
+    "connections": 264,
+    "logins": 268
+  },
+  "topCountries": [
+    {
+      "cc": "FR",
+      "name": "法国",
+      "count": 122795,
+      "share": 95.26
+    },
+    {
+      "cc": "CN",
+      "name": "中国",
+      "count": 3053,
+      "share": 2.37
+    }
+  ],
+  "metrics": {
+    "mttd": null,
+    "mttr": 60.0,
+    "blocks": 126,
+    "alerts": 1137
+  },
+  "web": {
+    "requests": 370
+  },
+  "redteam": {
+    "available": false
+  },
+  "missing": [],
+  "attack": {
+    "total": 1512896,
+    "unmapped": 767057,
+    "coveragePct": 49.3,
+    "techniques": 10
+  }
+}
